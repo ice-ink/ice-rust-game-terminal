@@ -1,0 +1,20 @@
+[package]
+name = "ice-rust-game-terminal"
+version = "0.1.0"
+edition = "2021"
+description = "A text-based game engine with native CLI and WebAssembly targets"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+path = "src/lib.rs"
+
+[[bin]]
+name = "play"
+path = "src/bin/play.rs"
+
+[dependencies]
+wasm-bindgen = "0.2"
+
+[profile.release]
+lto = true
+opt-level = "s"

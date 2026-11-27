@@ -1,0 +1,13 @@
+{
+  "name": "ice-rust-game-terminal",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Text game engine (Rust) with Vite + WebAssembly web frontend",
+  "scripts": {
+    "play": "cargo run --bin play",
+    "build:wasm": "npm --prefix web run build:wasm",
+    "dev": "npm --prefix web run dev",
+    "build": "npm --prefix web run build",
+    "preview": "npm --prefix web run preview"
+  }
+}

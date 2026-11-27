@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ICE Terminal</title>
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>ICE Terminal</h1>
+        <p class="tagline">Text adventure engine · Rust → WebAssembly</p>
+      </header>
+      <main id="terminal" aria-live="polite" aria-label="Game output"></main>
+      <form id="prompt-form" autocomplete="off">
+        <label for="command-input" class="sr-only">Command</label>
+        <span class="prompt" aria-hidden="true">&gt;</span>
+        <input
+          id="command-input"
+          type="text"
+          spellcheck="false"
+          autofocus
+          placeholder="type a command…"
+        />
+        <button type="submit">Enter</button>
+      </form>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
